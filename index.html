@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="전기기사 필기 매일 학습 — 왕기초 Day 1~6 (전압·전류·저항, 직렬·병렬, 직류·교류, 코일·콘덴서, 전자기 유도, 페이저·복소수)를 쉬운 비유와 5문제 퀴즈로 매일 한 걸음.">
+<meta name="theme-color" content="#FFD21E" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141518" media="(prefers-color-scheme: dark)">
+<title>전기기사 왕기초 학습장 — 매일 06:00</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="site-head">
+  <div class="tape" aria-hidden="true"></div>
+  <div class="head-in">
+    <div class="brand">
+      <p class="kicker">전기기사 필기 · 매일 06:00</p>
+      <h1 class="site-title">전기기사 왕기초 학습장</h1>
+      <p class="tagline">초등학생도 이해하는 전기의 3대장부터 — 매일 한 걸음, 55일</p>
+    </div>
+    <div class="panel progress-panel" id="progressPanel">
+      <div class="panel-top">
+        <span class="panel-label">오늘의 진도</span>
+        <span class="panel-count" aria-live="polite"><b id="doneCount">0</b> / 55일</span>
+      </div>
+      <div class="lamps" id="lampBoard" aria-hidden="true"></div>
+      <p class="panel-note" id="progressNote">학습 데이터를 불러오는 중…</p>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="로드맵과 검색">
+    <div class="side-card">
+      <label class="search-label" for="searchInput">🔎 학습 내용 검색</label>
+      <input class="search-input" id="searchInput" type="search" placeholder="예: 실효값, 코직콘교, 옴의 법칙" autocomplete="off">
+      <p class="search-hint" id="searchHint">제목·본문·암기법·퀴즈 해설까지 한 번에 찾아요.</p>
+    </div>
+
+    <div class="side-card">
+      <div class="filter-head">
+        <span class="filter-title">📌 진도 필터</span>
+        <div class="filter-row" role="group" aria-label="진도 필터">
+          <button type="button" class="fbtn" data-filter="all" aria-pressed="true">전체</button>
+          <button type="button" class="fbtn" data-filter="todo" aria-pressed="false">안 본 Day</button>
+          <button type="button" class="fbtn" data-filter="done" aria-pressed="false">완료한 Day</button>
+        </div>
+      </div>
+      <nav class="roadmap" id="roadmapNav" aria-label="Step 0~6 전체 로드맵"></nav>
+    </div>
+  </aside>
+
+  <main class="main" id="main">
+    <div class="viewbar" role="tablist" aria-label="보기 전환">
+      <button type="button" class="viewtab" id="tabDay" role="tab" aria-selected="true" data-mode="day">📖 Day 학습</button>
+      <button type="button" class="viewtab" id="tabCards" role="tab" aria-selected="false" data-mode="cards">🧠 암기 카드 모아보기</button>
+    </div>
+    <section id="searchResults" class="search-results" aria-live="polite" hidden></section>
+    <section id="lessonView" class="lesson-view" aria-label="Day 학습 내용"></section>
+    <section id="cardsView" class="cards-view" aria-label="암기 카드 모아보기" hidden></section>
+  </main>
+</div>
+
+<footer class="site-foot">
+  <p>매일 06:00 새 학습이 <code>data/lessons.json</code>에 올라오면 이 페이지도 함께 새로워집니다. · 진도와 퀴즈 기록은 이 브라우저에만 저장돼요.</p>
+</footer>
+
+<noscript>
+  <p style="max-width:720px;margin:24px auto;padding:16px;border:2px solid #1B1A14;background:#FFFDF3;color:#1B1A14;font-weight:700;">
+    이 학습장은 퀴즈 채점과 진도 저장에 자바스크립트를 사용해요. 브라우저에서 자바스크립트를 켜 주세요.
+  </p>
+</noscript>
+</body>
+</html>
