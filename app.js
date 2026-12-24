@@ -452,7 +452,7 @@
 
     return '<div class="card-course">' +
       '<h2 class="card-course-head">암기 카드 모아보기</h2>' +
-      '<p class="card-course-sub">Day 1~9의 3줄 요약과 핵심 암기법을 한눈에 복습하세요.</p>' +
+      '<p class="card-course-sub">Day 1~10의 3줄 요약과 핵심 암기법을 한눈에 복습하세요.</p>' +
       '<div class="cards-top" role="group" aria-label="암기 카드 Day 필터">' + filters + '</div>' +
       body + '</div>';
   }
